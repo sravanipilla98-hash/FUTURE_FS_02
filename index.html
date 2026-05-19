@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Lead Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="crm-box">
+        <h2>Client Lead Management System</h2>
+        
+        <div class="form-inputs">
+            <input type="text" id="clientName" placeholder="Enter Client Name">
+            <input type="email" id="clientEmail" placeholder="Enter Email">
+            
+            <select id="clientStatus">
+                <option value="New">New</option>
+                <option value="Contacted">Contacted</option>
+                <option value="Converted">Converted</option>
+            </select>
+            
+            <textarea id="clientNotes" placeholder="Add follow-up notes..."></textarea>
+            
+            <button id="addLeadBtn">Add Lead</button>
+        </div>
+
+        <h3>Current Leads</h3>
+        <div id="leadsList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
